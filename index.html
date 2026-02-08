@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Propose Day 💖</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            color: white;
+        }
+
+        .page {
+            display: none;
+            padding: 80px 20px;
+            min-height: 100vh;
+        }
+
+        .active {
+            display: block;
+        }
+
+        h1 {
+            font-size: 38px;
+        }
+
+        p {
+            font-size: 18px;
+            max-width: 750px;
+            margin: 20px auto;
+            line-height: 1.6;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 25px;
+            background-color: #ff4d6d;
+            color: white;
+            cursor: pointer;
+            margin: 8px;
+        }
+
+        button:hover {
+            background-color: #c9184a;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Home -->
+<div class="page active" id="home">
+    <h1>Happy Propose Day 💖</h1>
+    <p>This is specially made for my favourite people 💕</p>
+    <button onclick="showPage('harika')">Harika 💫</button>
+    <button onclick="showPage('renuka')">Renuka 🌸</button>
+    <button onclick="showPage('chandana')">Chandana 🌷</button>
+</div>
+
+<!-- Harika -->
+<div class="page" id="harika">
+    <h1>Harika 💫</h1>
+    <p>
+        Nuvvu naa friend matrame kaadu…  
+        naa comfort person, naa safe place, naa peace 🥺❤️  
+        Mana bond ki name undakapovachu… kani chala special 💕  
+        Naa bad days lo support chesedi nuvve,  
+        naa happiness ni double chesedi kuda nuvve.  
+        Sometimes anipisthundi God special ga design chesi  
+        naa life lo pampinchinattu 💫  
+        You are more than just my best friend 💞  
+        Life lo eppudu mana connection ilaane undali.
+    </p>
+
+    <button onclick="showOpinion('Harika')">What's Your Opinion? 💬</button>
+    <br>
+    <button onclick="showPage('home')">Back</button>
+</div>
+
+<!-- Renuka -->
+<div class="page" id="renuka">
+    <h1>Renuka 🌸</h1>
+    <p>
+        Mana silly games, nonstop chitchats, random outings 😂💕  
+        Useless arguments kuda sweet memories aipoyayi ❤️  
+        Nuvvu unte fun automatic ga start aipothundi 😄  
+        Laugh cheyyadaniki reason kavalsina avasaram ledu mana madhya.  
+        Mana gang moments naa life lo chala special 💫  
+        You are not just my friend…  
+        you are my happiness partner and vibe match 💞  
+        Forever mana craziness continue cheddam.
+    </p>
+
+    <button onclick="showOpinion('Renuka')">What's Your Opinion? 💬</button>
+    <br>
+    <button onclick="showPage('home')">Back</button>
+</div>
+
+<!-- Chandana -->
+<div class="page" id="chandana">
+    <h1>Chandana 🌷</h1>
+    <p>
+        Mana outings, funny talks, random photos 📸😄  
+        Chinna moments kuda big memories aipoyayi mana vallaa 💕  
+        Nuvvu unte situation ela unna fun guaranteed 😂  
+        Stress unna kuda mana talks tho relief vastundi.  
+        Mana friendship simple kaadu…  
+        full entertainment + comfort combo ❤️  
+        Forever mana bond ilaane strong ga undali.
+    </p>
+
+    <button onclick="showOpinion('Chandana')">What's Your Opinion? 💬</button>
+    <br>
+    <button onclick="showPage('home')">Back</button>
+</div>
+
+<script>
+    function showPage(pageId) {
+        var pages = document.getElementsByClassName("page");
+        for (var i = 0; i < pages.length; i++) {
+            pages[i].classList.remove("active");
+        }
+        document.getElementById(pageId).classList.add("active");
+    }
+
+    function showOpinion(name) {
+        var reply = prompt("Tell me your opinion about our friendship 💕");
+
+        if (reply !== null && reply !== "") {
+            alert("Aww 🥰 Thank you " + name + " 💖\nYour reply: " + reply);
+        } else {
+            alert("No reply ah? 😄 Still love you 💕");
+        }
+    }
+</script>
+
+</body>
+</html>
